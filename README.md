@@ -76,8 +76,12 @@ Light and dark themes share one set of CSS variables in `src/index.css`, switche
 - Address: Kydganj ADC Chauraha, near Gangotri Hospital, Prayagraj, Uttar Pradesh 211003. Office hours: 11:00 am to 7:00 pm.
 - Poster images belong to Mankameshwar Motors. Barlow Condensed, DM Sans and Tiro Devanagari Hindi are used under the SIL Open Font License. Brand names shown in the posters belong to their respective owners.
 
+## Deployment
+
+- Repository: [skriptinveek/mankameshwar-motors](https://github.com/skriptinveek/mankameshwar-motors). The `main` branch is connected to the Vercel project `mankameshwar-motors`, so every push to `main` starts a production deployment.
+- Live site: [mankameshwar-motors.vercel.app](https://mankameshwar-motors.vercel.app/). Vercel runs `npm run build` and serves `dist`.
+- The canonical link, `og:url`, `og:image` and JSON-LD `url` in `index.html` point at this domain. If a custom domain is added later, update those four values.
+
 ## Before going live
 
-- Replace the relative `og:image` path in `index.html` with an absolute URL once the production domain is known.
-- Point the canonical URL and JSON-LD `url` (not set yet) at the live domain.
 - The map is a standard Google Maps embed and needs network access in the browser to render.
