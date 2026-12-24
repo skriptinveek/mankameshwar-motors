@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mankameshwar Motors | Second-Hand Bikes in Kydganj, Prayagraj</title>
+    <meta
+      name="description"
+      content="Quality-checked second-hand bikes and scooties in Kydganj, Prayagraj. Easy finance, insurance transfer, paperwork support and honest prices at Mankameshwar Motors."
+    />
+    <meta name="theme-color" content="#F4EDDD" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/barlow-condensed-900.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/images/hero-classic.webp" as="image" type="image/webp" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mankameshwar Motors | Bike Badlo. Tension Nahi." />
+    <meta
+      property="og:description"
+      content="Quality-checked second-hand bikes and scooties in Kydganj, Prayagraj. Easy finance, paperwork support and honest prices."
+    />
+    <meta property="og:image" content="/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mm-theme')
+          var theme = saved === 'dark' || saved === 'light' ? saved : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoDealer",
+        "name": "Mankameshwar Motors",
+        "description": "Trusted second-hand bike and scooty dealer in Kydganj, Prayagraj. Quality-checked two-wheelers with finance, paperwork and insurance transfer support.",
+        "telephone": "+91-87870-54576",
+        "priceRange": "₹₹",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kydganj ADC Chauraha, near Gangotri Hospital",
+          "addressLocality": "Prayagraj",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "211003",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 25.4341879,
+          "longitude": 81.8582735
+        },
+        "sameAs": ["https://www.instagram.com/mankameshwarmotors/"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

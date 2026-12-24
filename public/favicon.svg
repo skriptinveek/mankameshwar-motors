@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="4" fill="#D32B22"/>
+  <path d="M0 52h64v12H0z" fill="#F5C443"/>
+  <path d="M44 52h20v12H44z" fill="#1E47B8"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="31" letter-spacing="-2" fill="#FFF8EA">MM</text>
+</svg>
